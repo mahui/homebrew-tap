@@ -1,6 +1,6 @@
 cask "diskly" do
-  version "2.3.2"
-  sha256 "07d6d5138b01322a7f60fdd4aaf675cfcc61a77a6e50d761fbf7ffb0303dac80"
+  version "2.4.0"
+  sha256 "5e6821e4e369b9e02b5742d157ce818c4c2d410cd3a010c1ab5e997ac8fb2823"
 
   url "https://github.com/mahui/diskly-dist/releases/download/v#{version}/Diskly-#{version}.dmg"
   name "Diskly"
